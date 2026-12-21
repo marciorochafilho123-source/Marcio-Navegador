@@ -1,0 +1,11 @@
+
+{
+  "name": "Marcio Navegador",
+  "short_name": "Marcio",
+  "description": "Navegador moderno da Marcio Tecnologia",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#080d18",
+  "theme_color": "#087bff",
+  "orientation": "any"
+}
